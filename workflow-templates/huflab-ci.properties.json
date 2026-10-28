@@ -1,0 +1,5 @@
+{
+  "name": "HufLab CI",
+  "description": "HufLab's standard CI: build, test and dependency review with read-only permissions.",
+  "categories": ["Continuous integration"]
+}
